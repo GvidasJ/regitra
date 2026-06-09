@@ -1,0 +1,33 @@
+{
+  "base_url": "https://vp.regitra.lt/",
+  "category": "A",
+
+  "watch_from": "today",
+  "watch_until": "2026-07-31",
+
+  "poll_interval_seconds": 90,
+  "jitter_seconds": 30,
+  "render_wait_seconds": 4,
+  "between_tabs_seconds": 1.5,
+  "hot_cooldown_seconds": 240,
+
+  "targets": [
+    { "name": "Vilnius - my own motorcycle",     "url": null },
+    { "name": "Vilnius - Regitra's motorcycle",  "url": null },
+    { "name": "Utena - my own motorcycle",       "url": null },
+    { "name": "Utena - Regitra's motorcycle",    "url": null }
+  ],
+
+  "alerts": { "desktop": true, "sound": true, "email": true },
+
+  "detector_js": null,
+
+  "api_detector": {
+    "enabled": false,
+    "url_contains": "",
+    "date_field": "date",
+    "time_field": "time",
+    "available_field": null,
+    "available_value": true
+  }
+}

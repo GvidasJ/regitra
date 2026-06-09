@@ -1,0 +1,15 @@
+# Logged-in browser profile (contains your session - NEVER commit)
+.userdata/
+
+# Saved API response bodies from --inspect
+captures/
+
+# Local secrets / config
+.env
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

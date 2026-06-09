@@ -1,0 +1,3 @@
+# Browser automation - drives a real Chrome you log into once.
+# After installing, run:  python -m playwright install chromium
+playwright>=1.44
